@@ -1,1 +1,1 @@
-Moj pierwszy projekt GitHub 
+Wersja z galezi master 
